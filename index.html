@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="吴京宁 — AI 产品经理作品集 / Wu Jingning — AI Product Manager portfolio." />
+    <title>吴京宁 — AI 产品经理</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@100..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="home">
+    <svg class="svg-sprite" aria-hidden="true">
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+      </symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24">
+        <path d="M4 12h16M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+      </symbol>
+      <symbol id="i-asterisk" viewBox="0 0 24 24">
+        <path d="M12 3v18M5.2 6.5l13.6 11M18.8 6.5 5.2 17.5M3 12h18M6.5 5.2l11 13.6M17.5 5.2l-11 13.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 4v16M4 12h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M3 8h18M3 16h18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+      </symbol>
+      <symbol id="i-down" viewBox="0 0 24 24">
+        <path d="M12 4v16M6 14l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+      </symbol>
+    </svg>
+
+    <div class="cursor" id="cursor" aria-hidden="true">
+      <span class="cursor__dot"></span>
+      <span class="cursor__ring"></span>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="#top" id="brandMonogram">WJ /NG</a>
+      <div class="topbar__right">
+        <span class="topbar__status" id="topbarStatus">Available</span>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="overlay">
+          <span>菜单 Menu</span>
+          <svg class="icon icon--plus" aria-hidden="true"><use href="#i-plus" /></svg>
+          <svg class="icon icon--close" aria-hidden="true"><use href="#i-close" /></svg>
+        </button>
+      </div>
+    </header>
+
+    <nav class="overlay" id="overlay" aria-label="Site menu" hidden>
+      <div class="overlay__inner">
+        <a href="#intro"><span>01</span><span class="bi"><span class="bi__zh">简介</span><span class="bi__en">Intro</span></span></a>
+        <a href="#work"><span>02</span><span class="bi"><span class="bi__zh">作品</span><span class="bi__en">Work</span></span></a>
+        <a href="#about"><span>03</span><span class="bi"><span class="bi__zh">关于</span><span class="bi__en">About</span></span></a>
+        <a href="#contact"><span>04</span><span class="bi"><span class="bi__zh">联系</span><span class="bi__en">Contact</span></span></a>
+      </div>
+      <p class="overlay__meta" id="overlayMeta">AI 产品经理 · 产品设计 — AI Product Manager · Product Design</p>
+    </nav>
+
+    <main id="top">
+      <section class="hero" id="intro">
+        <div class="hero__marquee" aria-hidden="true">
+          <div class="marquee__track" id="heroMarquee"></div>
+        </div>
+        <div class="hero__body">
+          <h1 class="hero__name" id="heroName">
+            <span class="bi"><span class="bi__zh">吴京宁</span><span class="bi__en">Wu Jingning</span></span>
+          </h1>
+          <p class="hero__role" id="heroRole"><span class="bi"><span class="bi__zh">AI 产品经理</span><span class="bi__en">AI Product Manager</span></span></p>
+          <div class="hero__meta">
+            <span id="heroLocation"><span class="bi"><span class="bi__zh">AI 解决方案</span><span class="bi__en">AI Solutions</span></span></span>
+            <span class="hero__dot" aria-hidden="true"></span>
+            <span id="heroAvailability"><span class="bi"><span class="bi__zh">产品设计</span><span class="bi__en">Product Design</span></span></span>
+          </div>
+        </div>
+        <div class="hero__scroll" aria-hidden="true">
+          <span class="bi"><span class="bi__zh">向下滚动查看更多</span><span class="bi__en">Scroll for more</span></span>
+          <svg class="icon" aria-hidden="true"><use href="#i-down" /></svg>
+        </div>
+      </section>
+
+      <section class="works" id="work">
+        <header class="section-head reveal">
+          <span class="section-num">(02)</span>
+          <h2 class="section-title"><span class="bi"><span class="bi__zh">精选作品</span><span class="bi__en">Selected Works</span></span></h2>
+          <p class="section-lede" id="workIntro"><span class="bi"><span class="bi__zh">精选项目 /</span><span class="bi__en">Selected projects /</span></span></p>
+        </header>
+        <div class="cube-stage reveal" id="cubeStage">
+          <div class="cube" id="worksCube" role="group" aria-label="Featured works cube"></div>
+          <div class="cube__shadow" aria-hidden="true"></div>
+          <div class="cube__indicator" id="cubeIndicator" aria-label="Cube faces"></div>
+          <p class="cube__hint"><span class="bi"><span class="bi__zh">拖动旋转 · 滚轮缩放 · 点击图片打开</span><span class="bi__en">Drag to rotate · Scroll to zoom · Click an image to open</span></span></p>
+        </div>
+        <ul class="works__list" id="workList"></ul>
+        <p class="works__note reveal" id="workNote"></p>
+      </section>
+
+      <div class="marquee-strip" aria-hidden="true">
+        <div class="marquee__track marquee__track--strip" id="stripMarquee"></div>
+      </div>
+
+      <section class="about" id="about">
+        <header class="section-head reveal">
+          <span class="section-num">(03)</span>
+          <h2 class="section-title"><span class="bi"><span class="bi__zh">关于</span><span class="bi__en">About</span></span></h2>
+        </header>
+        <div class="about__bio" id="aboutBio"></div>
+        <div class="about__process reveal">
+          <p class="about__subtitle">我的设计流程 · My design process</p>
+          <ol class="process-list" id="processList"></ol>
+        </div>
+        <blockquote class="pull-quote reveal" id="processQuote"></blockquote>
+      </section>
+
+      <section class="contact" id="contact">
+        <header class="section-head reveal">
+          <span class="section-num">(04)</span>
+          <h2 class="section-title"><span class="bi"><span class="bi__zh">联系</span><span class="bi__en">Contact</span></span></h2>
+        </header>
+        <p class="section-lede reveal" id="contactLede"><span class="bi"><span class="bi__zh">优先联系方式 /</span><span class="bi__en">Preferred contact methods /</span></span></p>
+        <a class="contact__email reveal" id="contactEmail" href="mailto:hello@wujingning.com">
+          <span>hello@wujingning.com</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+        </a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span class="footer__monogram" id="footerMonogram">WJ /NG</span>
+      <span class="footer__name" id="footerName">Wu Jingning</span>
+      <span class="footer__copy" id="footerCopy">© 2026 Wu Jingning</span>
+      <a class="footer__top" href="#top">
+        返回顶部 Back to top
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-right" /></svg>
+      </a>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

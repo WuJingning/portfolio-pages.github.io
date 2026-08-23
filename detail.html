@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="项目详情 / Project details." />
+    <title>项目详情 — 吴京宁</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@100..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="detail">
+    <svg class="svg-sprite" aria-hidden="true">
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+      </symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24">
+        <path d="M4 12h16M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+      </symbol>
+    </svg>
+    <header class="detail-bar">
+      <a class="brand" href="index.html" aria-label="返回首页 Back to home">
+        <span class="brand__monogram" id="detailMonogram">AB /GD</span>
+      </a>
+      <a class="detail-bar__back" href="index.html" aria-label="返回首页 Back to home">
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-right" /></svg>
+        返回 Back
+      </a>
+      <span class="detail-bar__title" id="detailNavTitle">项目 / Project</span>
+    </header>
+    <main class="project" id="projectRoot"></main>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
